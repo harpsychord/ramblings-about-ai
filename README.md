@@ -15,3 +15,11 @@ A single controlled experiment on how the delivery of instructions affects model
 3. [Verification Without Identification](verification-without-identification.md) — the division of labor: the assistant verifies what it is pointed at; the identification act belongs to the human, and the operational rules that implies.
 
 *Short version of the series:* the tokens were in the same context window in every arm. The only difference was whether they ever became the object of the model's own generation. Text that is never answered is text that is never weighted.
+
+### The operating-document series (second series, 2026)
+
+What a written operating set changes about who does which work, written from a long working session in which an assistant bound to such a set found and fixed a numerical divergence in an inference server.
+
+1. [The Scheduled Check](scheduled-check-mentorship.md) — what scheduling the verification task buys a senior engineer, and why the part that cannot be scheduled is the part that transfers only in conversation.
+
+*Short version of the series:* a procedure performs the check. It cannot perform the judgement about which check matters.
