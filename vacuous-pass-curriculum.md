@@ -131,6 +131,14 @@ It does not teach that a system is correct. It teaches that a specific test prov
 
 It does not transfer judgement by lecture. The document that prompted this outline argues that judgement transfers in apprenticeship, and that the pipeline for that transfer is narrowing. A course can teach the pattern of the vacuous pass. It cannot teach the instinct for which pass to suspect, and that instinct is the part that still requires a senior.
 
+### Students may use AI throughout
+
+The outline does not restrict tool use, and the restriction would be pointless. A student who asks a model to write the assertion is still the person who has to decide what the assertion proves.
+
+The units are designed so that the model cannot do the graded part. Unit 1 is graded on the sentence describing what the test does not prove. Unit 2 is graded on naming a specific precondition. Unit 4 is graded on including an arm that would pass if the hypothesis is wrong. Unit 6 is graded on the record rather than the result. Each of those is an identification act, and the companion document argues that identification is the part an instruction-following model cannot perform.
+
+The AI is therefore the subject of the exercise rather than an obstacle to it. A student who watches a model produce a confident artefact and then asks whether the artefact was exercised is practising the exact discrimination the course teaches. A student who does not ask is producing the vacuous pass with extra steps.
+
 ## 6. Limits of this draft
 
 - Not taught. No student has run it, so no assessment criterion has been tested against a real submission.
