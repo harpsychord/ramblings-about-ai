@@ -111,6 +111,18 @@ The only prerequisite is enough fluency in one language to read a conditional an
 
 A programme that treats programming as something learned outside the classroom can place the whole block as a co-requisite reading and lab pair, with the in-class time spent on Unit 1 and Unit 4, which are the two units that carry judgement rather than procedure.
 
+### A second co-requisite: semantics
+
+The block would benefit from a companion linguistics course on semantics, and the reason is specific rather than general.
+
+Every unit in this outline is an exercise in what a sentence means. Unit 1 asks students to write what a test proves, which is a claim about the reference of an assertion. Unit 2 asks them to break a path without breaking the test, which requires holding two statements that are both true and proving nothing about the same thing. Unit 4 requires stating the expected outcome of each arm before running it, which is a prediction about what a result would refer to.
+
+The worked example turns on it. Two different questions were both called parity in the same area of the codebase. One asked whether the output text matched the uncached baseline. The other asked whether a cached prefix was reused. The existing suite answered the second question and its name implied it answered the first, so a passing result read as evidence about a branch the suite never entered. A student who does not notice that a term has shifted under them will draw the wrong conclusion from a green run.
+
+The same applies to the vocabulary of the gate. "Vacuous" has a precise meaning in logic, a statement is vacuously true when its antecedent is never satisfied, and that is exactly the failure being taught. A course that has not covered it will have to define the term mid-lab, and the definition is the lesson.
+
+The minimum content is reference and sense, the distinction between a sentence being true and a sentence being informative, and the logical sense of vacuous truth. None of it requires a programming prerequisite and none of it requires the example to be present.
+
 ## 5. What this curriculum does not teach
 
 It does not teach test automation, coverage tooling, or property-based testing. Those are separate skills and are assumed if present.
