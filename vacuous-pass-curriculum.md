@@ -41,7 +41,7 @@ The upstream record is at https://github.com/SergiioB/xe-serve/pull/30, which ca
 
 ### Unit 1. What a test can prove
 
-Two hours. No code.
+Estimated two hours. No code.
 
 A test is a claim about a path, not a claim about a program. State the path before writing the assertion. If the path cannot be named, the assertion cannot be interpreted.
 
@@ -51,7 +51,7 @@ Exercise. Given a function signature and a description, write the sentence "this
 
 ### Unit 2. Constructing the vacuous pass
 
-Three hours. Lab.
+Estimated three hours. Lab.
 
 Students are given a passing test and asked to break the code path it exercises without breaking the test. The test must still pass.
 
@@ -63,7 +63,7 @@ Assessment criterion. The write-up must identify a specific condition, not a gen
 
 ### Unit 3. Precondition gates
 
-Three hours. Lab.
+Estimated three hours. Lab.
 
 A gate that checks whether the conditions for the main gate are met. The real example is a vacuity gate that asserts the system prompt exceeded the threshold and that the cache actually fired, before any parity assertion is trusted.
 
@@ -73,7 +73,7 @@ The lesson is the ordering. The precondition gate must be evaluated first and mu
 
 ### Unit 4. Attribution when a gate fails
 
-Three hours. Lab.
+Estimated three hours. Lab.
 
 A failing gate localises the failure to a phase, not to a cause. Students are given a failing parity gate and three candidate causes, and must design an experiment that discriminates between them.
 
@@ -85,7 +85,7 @@ Assessment criterion. The design must include an arm that would produce a passin
 
 ### Unit 5. Recording the dead ends
 
-Two hours. Written.
+Estimated two hours. Written.
 
 Students document the hypotheses they eliminated and why. The requirement is that a reader who did not run the experiments can follow the elimination.
 
@@ -95,7 +95,7 @@ Assessment criterion. The record must state what would change the conclusion, no
 
 ### Unit 6. Capstone
 
-Six hours. Individual or paired.
+Estimated six hours. Individual or paired.
 
 Students are given a system with a caching or optimisation layer and asked to determine whether the layer changes observable behaviour. They must design the differential test, implement a precondition gate, run the attribution experiments, and record the dead ends.
 
@@ -146,7 +146,7 @@ Handing the whole assignment to a model fails for a structural reason. The parts
 - Not taught. No student has run it, so no assessment criterion has been tested against a real submission.
 - One reviewer. The author wrote it and cannot certify it. An independent reviewer representing the intended audience, a programme committee or a practising engineer, has not seen it.
 - One worked example. The example is real and public, but a single case does not establish that the pattern generalises. Unit 4 in particular assumes students can design discriminating experiments, which is a skill the outline asserts rather than demonstrates.
-- Not checked against any accreditation requirement. Credit hours, prerequisites and learning outcomes are placeholders.
+- Not checked against any accreditation requirement. Credit hours, prerequisites and learning outcomes are placeholders. The per-unit hour figures in the outline are the author's estimates from reading the material, not measurements. No teaching has been timed.
 - The attribution in Unit 4 is the hardest unit to teach and the one least evidenced here. The real sequence involved five wrong turns over several hours. Compressing that into a three-hour lab may remove the part students most need to see, which is that the wrong turns were reasonable.
 
 ## 7. The short version
