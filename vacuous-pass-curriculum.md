@@ -101,13 +101,15 @@ Students are given a system with a caching or optimisation layer and asked to de
 
 The grading is on the record rather than the result. A student who concludes "no difference found" and documents four eliminated hypotheses passes. A student who concludes "difference found" without attribution fails.
 
-## 4. Prerequisites
+## 4. Prerequisites and placement
 
-One course in software testing or equivalent, covering assertions, test harnesses and fixtures.
+No separate course is required. The material fits as a co-requisite lab block inside an existing software development or programming course, marked as such rather than as a standalone requirement.
 
-Familiarity with one systems language, enough to read a conditional and a loop. The example involves a GPU kernel but the kernel is not required reading; the unit that uses it can be substituted with a branch in application code.
+The reason is that the units do not depend on a tool. Unit 1 is a sentence about what a test proves. Unit 2 asks students to break a path without breaking the assertion. Unit 3 orders two gates. Unit 4 designs one experiment that discriminates between three hypotheses. Unit 5 writes down what was eliminated. None of those requires a particular language, framework or hardware.
 
-No linear algebra, no numerical methods, and no knowledge of the specific model or hardware. The example was found by a differential test, not by reading floating-point behaviour.
+The only prerequisite is enough fluency in one language to read a conditional and a loop. The worked example involves a GPU kernel but the kernel is not required reading; the unit that uses it can be substituted with a branch in application code. No linear algebra, no numerical methods, and no knowledge of the specific model or hardware. The example was found by a differential test, not by reading floating-point behaviour.
+
+A programme that treats programming as something learned outside the classroom can place the whole block as a co-requisite reading and lab pair, with the in-class time spent on Unit 1 and Unit 4, which are the two units that carry judgement rather than procedure.
 
 ## 5. What this curriculum does not teach
 
