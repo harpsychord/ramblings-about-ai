@@ -20,6 +20,6 @@ A single controlled experiment on how the delivery of instructions affects model
 
 What a written operating set changes about who does which work, written from a long working session in which an assistant bound to such a set found and fixed a numerical divergence in an inference server.
 
-1. [The Scheduled Check](scheduled-check-mentorship.md) — what scheduling the verification task buys a senior engineer, and why the part that cannot be scheduled is the part that transfers only in conversation.
+1. [The Scheduled Check](scheduled-check-mentorship.md) — what scheduling the verification task buys a senior engineer, and why the part that cannot be scheduled is the part that transfers only in conversation. Written from the session behind [SergiioB/xe-serve#30](https://github.com/SergiioB/xe-serve/pull/30), where a parity test that should have passed turned out to be a numerical divergence in a cached inference path.
 
 *Short version of the series:* a procedure performs the check. It cannot perform the judgement about which check matters.

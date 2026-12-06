@@ -9,6 +9,8 @@
 
 All identifying data has been removed, as in the companion documents: the people, the model, the platform, the working directories, the guidance set, and the calendar dates.
 
+The working session this is written from is publicly documented. An assistant bound to an operating set was investigating a vision-cache miss on an inference server and, chasing a failing parity test instead of the original task, found that forcing a prefill chunk boundary at the system prompt changed model output even when nothing was restored. The fix, the regression suite and the written analysis are at https://github.com/SergiioB/xe-serve/pull/30.
+
 ---
 
 ## 1. The observation
