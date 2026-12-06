@@ -139,6 +139,8 @@ The units are designed so that the model cannot do the graded part. Unit 1 is gr
 
 The AI is therefore the subject of the exercise rather than an obstacle to it. A student who watches a model produce a confident artefact and then asks whether the artefact was exercised is practising the exact discrimination the course teaches. A student who does not ask is producing the vacuous pass with extra steps.
 
+Handing the whole assignment to a model fails for a structural reason. The parts a model can produce are the parts that verify directly. An assertion either compiles and passes or it does not, and that check carries no information about whether the path was reached. The graded parts are the sentences that cannot be checked mechanically, what the test does not prove, which precondition would have caught the gap, which arm would pass if the hypothesis is wrong. Those are the identification acts, and a model left to do the whole assignment produces the verifiable half and omits the half that was being graded.
+
 ## 6. Limits of this draft
 
 - Not taught. No student has run it, so no assessment criterion has been tested against a real submission.
